@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Price Cart – Privacy Policy</title>
+<style>
+:root{--bg:#fff;--fg:#1d1d1f;--muted:#6b6b70;--line:#e3e3e8;--accent:#0a7d3e;color-scheme:light dark}
+@media (prefers-color-scheme:dark){:root{--bg:#161618;--fg:#f2f2f5;--muted:#a1a1a8;--line:#34343a;--accent:#4cc38a}}
+body{margin:0;background:var(--bg);color:var(--fg);font:16px/1.6 system-ui,-apple-system,"Segoe UI",sans-serif}
+main{max-width:720px;margin:0 auto;padding:32px 16px 64px}
+h1{font-size:28px;margin:0 0 8px}h2{font-size:20px;margin:28px 0 8px}
+a{color:var(--accent)}code{font-size:.9em;padding:0 4px;border:1px solid var(--line);border-radius:4px}
+hr{border:0;border-top:1px solid var(--line);margin:40px 0}li{margin:6px 0}em{color:var(--muted);font-style:normal}
+</style>
+</head>
+<body>
+<main>
+<h1>Privacy Policy — Price Cart</h1>
+<p><em>Last updated: 30 November 2026</em></p>
+<p>Price Cart is a browser extension that shows the price of the same product (same barcode) at Coles and Woolworths while you browse their websites, and alerts you when an item reaches your target price. It is an independent project and is not affiliated with, endorsed by, or connected to Coles or Woolworths.</p>
+<p><strong>Short version: everything stays in your browser. The developer receives no data at all.</strong></p>
+<h2>What the extension stores</h2>
+<p>Stored only in your browser (<code>chrome.storage.local</code>) on your own computer:</p>
+<ul>
+<li>Your price list: product names, product links, barcodes, the target prices you set, and the price history the extension has seen.</li>
+<li>Your settings, including — only if you turn on email alerts — your own Resend API key and the email addresses you entered.</li>
+</ul>
+<p>Nothing is stored on any server run by the developer. Uninstalling the extension deletes all of it.</p>
+<h2>What the extension reads</h2>
+<ul>
+<li><strong>On coles.com.au and woolworths.com.au product pages that you open</strong>, it reads the product data the page has already loaded (product ID, name, brand, size, barcode, price, promotion, availability, image link). It does not read anything else on those pages, and does not run on any other website.</li>
+<li>It does not read your browsing history, your account details, your trolley, or any form you fill in.</li>
+</ul>
+<h2>Network requests the extension makes</h2>
+<ul>
+<li><strong>Woolworths</strong> (<code>www.woolworths.com.au</code>): to show the Woolworths price while you look at a Coles product, and once a day to check the Woolworths prices on your list, the extension calls the same product search / product detail endpoints the Woolworths website itself uses, from your browser, at a low rate (at least 4 seconds apart; it stops for an hour if it is blocked).</li>
+<li><strong>Coles</strong>: the extension never sends requests to Coles. Coles prices are only read from pages you open yourself.</li>
+<li><strong>Resend</strong> (<code>api.resend.com</code>) — only if you turn on email alerts: when an item reaches its target price, the alert (product names, prices and links) is sent through your own Resend account to the email addresses you entered. Access to <code>api.resend.com</code> is an optional permission that is only requested when you turn email alerts on, and is removed when you turn them off.</li>
+</ul>
+<p>There are no analytics, no tracking, no advertising, and no affiliate links. Your data is never sold or shared.</p>
+<h2>Export files</h2>
+<p>"Export list" saves your list (items, target prices, price history) to a JSON file on your computer. The export never includes your email settings or API key. What you do with that file is up to you.</p>
+<h2>Changes and contact</h2>
+<p>If this policy changes, the new version will be published at this address with a new date. Questions: please open an issue at <a href="https://github.com/chrisudf/price-cart-extension/issues.">https://github.com/chrisudf/price-cart-extension/issues.</a></p>
+<hr>
+<h2 id="zh">隐私政策（中文）</h2>
+<p>Price Cart 是一个浏览器插件：你逛 Coles / Woolworths 网站时，显示另一家同款（同条形码）的价格，并在到达你设的目标价时提醒你。本项目独立开发，与 Coles、Woolworths 无关。</p>
+<p><strong>简单说：所有数据都只在你的浏览器里，开发者收不到任何数据。</strong></p>
+<ul>
+<li><strong>存什么</strong>：你的清单（商品名、链接、条形码、目标价、看到过的价格）和设置，都只存在你电脑上的浏览器里（<code>chrome.storage.local</code>）。只有你打开邮件提醒时，才会存你自己的 Resend API key 和收件邮箱。卸载插件即全部删除。</li>
+<li><strong>读什么</strong>：只在你打开的 Coles / Woolworths 商品页上，读页面已经加载的商品数据（ID、名称、品牌、规格、条形码、价格、促销、有货、图片链接）。不读其他内容，不在其他网站运行，不读浏览记录、账号、购物车。</li>
+<li><strong>发什么请求</strong>：Woolworths——查同款和每天查一次清单里的价格，用 Woolworths 网站自己用的接口，从你的浏览器低频发出（间隔至少 4 秒，被拦就停一小时）；Coles——插件从不请求，价格只来自你自己打开的页面；Resend——只在你打开邮件提醒时，把到价提醒（商品名、价格、链接）通过你自己的 Resend 账号发到你填的邮箱，这个权限是可选的，打开时才申请、关掉时收回。</li>
+<li>没有统计、没有追踪、没有广告、没有返佣链接，数据不出售、不分享。</li>
+<li>导出的文件只包含清单，不包含邮件设置和 key。</li>
+<li>有问题请到 <a href="https://github.com/chrisudf/price-cart-extension/issues">https://github.com/chrisudf/price-cart-extension/issues</a> 提。</li>
+</ul>
+</main>
+</body>
+</html>

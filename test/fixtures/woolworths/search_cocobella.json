@@ -1,0 +1,567 @@
+{
+ "Products": [
+  {
+   "Products": [
+    {
+     "Stockcode": 724514,
+     "Name": "Cocobella Coconut Water Straight Up",
+     "Brand": "Cocobella",
+     "PackageSize": "1L",
+     "UrlFriendlyName": "cocobella-coconut-water-straight-up",
+     "Barcode": "9336243003166",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$5.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/724514.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 500999,
+     "Name": "Cocobella Coconut Water Chocolate Chocolate",
+     "Brand": "Cocobella",
+     "PackageSize": "1L",
+     "UrlFriendlyName": "cocobella-coconut-water-chocolate-chocolate",
+     "Barcode": "9336243003456",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$5.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/500999.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6024207,
+     "Name": "Cocobella Coconut Water Coffee Latte",
+     "Brand": "Cocobella",
+     "PackageSize": "1L",
+     "UrlFriendlyName": "cocobella-coconut-water-coffee-latte",
+     "Barcode": "9336243005320",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$5.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6024207.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 886724,
+     "Name": "Cocobella Coconut Water Watermelon & Mint",
+     "Brand": "Cocobella",
+     "PackageSize": "1L",
+     "UrlFriendlyName": "cocobella-coconut-water-watermelon-mint",
+     "Barcode": "9336243003159",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$5.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/886724.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 986332,
+     "Name": "Cocobella Coconut Water Straight Up",
+     "Brand": "Cocobella",
+     "PackageSize": "1L x 6 pack",
+     "UrlFriendlyName": "cocobella-coconut-water-straight-up",
+     "Barcode": "9336243003432",
+     "Price": 33,
+     "WasPrice": 33,
+     "CupString": "$5.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/986332.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6074120,
+     "Name": "Cocobella Choc Caramel Coconut Water",
+     "Brand": "Cocobella",
+     "PackageSize": "1L",
+     "UrlFriendlyName": "cocobella-choc-caramel-coconut-water",
+     "Barcode": "9336243003685",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$5.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6074120.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6073818,
+     "Name": "Cocobella Matcha Strawberry Coconut Water",
+     "Brand": "Cocobella",
+     "PackageSize": "1L",
+     "UrlFriendlyName": "cocobella-matcha-strawberry-coconut-water",
+     "Barcode": "9336243003678",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$5.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6073818.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6047566,
+     "Name": "Cocobella Chocolate Coconut Water",
+     "Brand": "Cocobella",
+     "PackageSize": "400mL",
+     "UrlFriendlyName": "cocobella-chocolate-coconut-water",
+     "Barcode": "9336243004392",
+     "Price": null,
+     "WasPrice": 3.8,
+     "CupString": "",
+     "IsAvailable": false,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6047566.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6042412,
+     "Name": "Cocobella Coconut Water",
+     "Brand": "Cocobella",
+     "PackageSize": "350mL",
+     "UrlFriendlyName": "cocobella-coconut-water",
+     "Barcode": "9336243003494",
+     "Price": 3.5,
+     "WasPrice": 3.5,
+     "CupString": "$10.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6042412.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 986333,
+     "Name": "Cocobella Coconut Water Coffee Latte",
+     "Brand": "Cocobella",
+     "PackageSize": "1L x 6 pack",
+     "UrlFriendlyName": "cocobella-coconut-water-coffee-latte",
+     "Barcode": "9336243005368",
+     "Price": 33,
+     "WasPrice": 33,
+     "CupString": "$5.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/986333.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 799788,
+     "Name": "Cococoast Natural Coconut Water Lychee",
+     "Brand": "Cococoast",
+     "PackageSize": "500mL",
+     "UrlFriendlyName": "cococoast-natural-coconut-water-lychee",
+     "Barcode": "9351908000007",
+     "Price": 2.5,
+     "WasPrice": 2.5,
+     "CupString": "$5.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/799788.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 839502,
+     "Name": "Cococoast Natural Coconut Water Pure",
+     "Brand": "Cococoast",
+     "PackageSize": "500mL",
+     "UrlFriendlyName": "cococoast-natural-coconut-water-pure",
+     "Barcode": "9369999312220",
+     "Price": 2.5,
+     "WasPrice": 2.5,
+     "CupString": "$5.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/839502.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 799842,
+     "Name": "Cococoast Natural Coconut Water Passionfruit",
+     "Brand": "Cococoast",
+     "PackageSize": "500mL",
+     "UrlFriendlyName": "cococoast-natural-coconut-water-passionfruit",
+     "Barcode": "9369999072278",
+     "Price": 2.5,
+     "WasPrice": 2.5,
+     "CupString": "$5.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/799842.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6047746,
+     "Name": "Cocobella Choc Caramel Coconut Water",
+     "Brand": "Cocobella",
+     "PackageSize": "400mL",
+     "UrlFriendlyName": "cocobella-choc-caramel-coconut-water",
+     "Barcode": "9336243004415",
+     "Price": 3.8,
+     "WasPrice": 3.8,
+     "CupString": "$9.50 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6047746.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6018421,
+     "Name": "H2Coco Coconut Water & Lychee",
+     "Brand": "H2Coco",
+     "PackageSize": "500mL",
+     "UrlFriendlyName": "h2coco-coconut-water-lychee",
+     "Barcode": "9339655096764",
+     "Price": 2.5,
+     "WasPrice": 2.5,
+     "CupString": "$5.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6018421.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 387059,
+     "Name": "Cocobella Fusions Mango Passion",
+     "Brand": "Cocobella",
+     "PackageSize": "400mL",
+     "UrlFriendlyName": "cocobella-fusions-mango-passion",
+     "Barcode": "9336243002695",
+     "Price": null,
+     "WasPrice": 3.5,
+     "CupString": "",
+     "IsAvailable": false,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/387059.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 242260,
+     "Name": "Cocobella Coconut Yogurt Blueberry",
+     "Brand": "Cocobella",
+     "PackageSize": "500g",
+     "UrlFriendlyName": "cocobella-coconut-yogurt-blueberry",
+     "Barcode": "9336243008284",
+     "Price": null,
+     "WasPrice": 6.5,
+     "CupString": "",
+     "IsAvailable": false,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/242260.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 688827,
+     "Name": "Cocobella Dairy Free Coconut Yoghurt Passionfruit",
+     "Brand": "Cocobella",
+     "PackageSize": "500g",
+     "UrlFriendlyName": "cocobella-dairy-free-coconut-yoghurt-passionfruit",
+     "Barcode": "9336243008321",
+     "Price": 5.5,
+     "WasPrice": 6.5,
+     "CupString": "$1.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/688827.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.00"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6039009,
+     "Name": "Cocobella Protein Coconut Yoghurt Pouch Strawberry",
+     "Brand": "Cocobella",
+     "PackageSize": "160g",
+     "UrlFriendlyName": "cocobella-protein-coconut-yoghurt-pouch-strawberry",
+     "Barcode": "9336243007614",
+     "Price": null,
+     "WasPrice": 2.9,
+     "CupString": "",
+     "IsAvailable": false,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6039009.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 553016,
+     "Name": "Cocobella Dairy Free Coconut Yoghurt Natural",
+     "Brand": "Cocobella",
+     "PackageSize": "500g",
+     "UrlFriendlyName": "cocobella-dairy-free-coconut-yoghurt-natural",
+     "Barcode": "9336243008291",
+     "Price": 5.5,
+     "WasPrice": 6.5,
+     "CupString": "$1.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/553016.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.00"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 688826,
+     "Name": "Cocobella Dairy Free Coconut Yoghurt Vanilla",
+     "Brand": "Cocobella",
+     "PackageSize": "500g",
+     "UrlFriendlyName": "cocobella-dairy-free-coconut-yoghurt-vanilla",
+     "Barcode": "9336243008307",
+     "Price": 5.5,
+     "WasPrice": 6.5,
+     "CupString": "$1.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/688826.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.00"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 205101,
+     "Name": "Cocobella Dairy Free Coconut Yoghurt Mango",
+     "Brand": "Cocobella",
+     "PackageSize": "500g",
+     "UrlFriendlyName": "cocobella-dairy-free-coconut-yoghurt-mango",
+     "Barcode": "9336243008314",
+     "Price": 5.5,
+     "WasPrice": 6.5,
+     "CupString": "$1.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/205101.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.00"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 85904,
+     "Name": "Cocobella Dairy Free Coconut Yoghurt Natural",
+     "Brand": "Cocobella",
+     "PackageSize": "900g",
+     "UrlFriendlyName": "cocobella-dairy-free-coconut-yoghurt-natural",
+     "Barcode": "9336243008178",
+     "Price": 9.5,
+     "WasPrice": 9.5,
+     "CupString": "$1.06 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/085904.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 885680,
+     "Name": "Cocobella Hydrate Tropical",
+     "Brand": "Cocobella",
+     "PackageSize": "500mL",
+     "UrlFriendlyName": "cocobella-hydrate-tropical",
+     "Barcode": "9336243002817",
+     "Price": 4,
+     "WasPrice": 4,
+     "CupString": "$8.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/885680.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  }
+ ],
+ "SearchResultsCount": 51
+}

@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>price-cart 比价清单</title>
+  <link rel="stylesheet" href="popup.css">
+</head>
+<body>
+  <header>
+    <h1>比价清单</h1>
+    <p id="summary" class="muted" aria-live="polite"></p>
+  </header>
+  <main id="list" aria-busy="true"></main>
+  <p id="flash" class="flash" role="status" hidden></p>
+  <footer>
+    <div class="checkbar">
+      <span id="checkline" class="muted" aria-live="polite"></span>
+      <button id="checknow" type="button">立即检查</button>
+    </div>
+    <p class="muted">Woolworths 每天 12:00 查一次（Chrome 要开着；关着的话下次打开补查）。Coles 的价格在你打开那件商品时更新。 <button id="settings" type="button" class="link">设置（邮件、导入导出）</button></p>
+  </footer>
+  <script type="module" src="popup.js"></script>
+</body>
+</html>

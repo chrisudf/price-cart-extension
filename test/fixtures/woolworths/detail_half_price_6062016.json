@@ -1,0 +1,23 @@
+{
+ "Product": {
+  "Stockcode": 6062016,
+  "Name": "Pringles Hot & Spicy Potato Chips",
+  "Brand": "Pringles",
+  "PackageSize": "53g",
+  "UrlFriendlyName": "pringles-hot-spicy-potato-chips",
+  "Barcode": "8886467114618",
+  "Price": 1.35,
+  "WasPrice": 2.7,
+  "CupString": "$2.55 / 100G",
+  "IsAvailable": true,
+  "IsHalfPrice": true,
+  "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6062016.jpg",
+  "HeaderTag": {
+   "Content": "Save $1.35"
+  },
+  "CentreTag": {
+   "TagContent": null,
+   "MultibuyData": null
+  }
+ }
+}

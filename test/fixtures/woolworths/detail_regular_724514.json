@@ -1,0 +1,21 @@
+{
+ "Product": {
+  "Stockcode": 724514,
+  "Name": "Cocobella Coconut Water Straight Up",
+  "Brand": "Cocobella",
+  "PackageSize": "1L",
+  "UrlFriendlyName": "cocobella-coconut-water-straight-up",
+  "Barcode": "9336243003166",
+  "Price": 5.5,
+  "WasPrice": 5.5,
+  "CupString": "$5.50 / 1L",
+  "IsAvailable": true,
+  "IsHalfPrice": false,
+  "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/724514.jpg",
+  "HeaderTag": null,
+  "CentreTag": {
+   "TagContent": null,
+   "MultibuyData": null
+  }
+ }
+}

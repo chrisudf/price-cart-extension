@@ -1,0 +1,767 @@
+{
+ "Products": [
+  {
+   "Products": [
+    {
+     "Stockcode": 6088286,
+     "Name": "Churu Complete Stew Wet Cat Food Chicken",
+     "Brand": "Churu",
+     "PackageSize": "50g",
+     "UrlFriendlyName": "churu-complete-stew-wet-cat-food-chicken",
+     "Barcode": "9360747002042",
+     "Price": 1.8,
+     "WasPrice": 1.8,
+     "CupString": "$3.60 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6088286.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6089072,
+     "Name": "Churu Complete Pate Wet Cat Food Chicken With Tuna",
+     "Brand": "Churu",
+     "PackageSize": "50g",
+     "UrlFriendlyName": "churu-complete-pate-wet-cat-food-chicken-with-tuna",
+     "Barcode": "9360747002134",
+     "Price": 1.8,
+     "WasPrice": 1.8,
+     "CupString": "$3.60 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6089072.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6067980,
+     "Name": "RAWR Chilled Chicken Cat Food Pouches",
+     "Brand": "RAWR",
+     "PackageSize": "60g x 7 pack",
+     "UrlFriendlyName": "rawr-chilled-chicken-cat-food-pouches",
+     "Barcode": "9309003156006",
+     "Price": 15,
+     "WasPrice": 15,
+     "CupString": "$3.57 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6067980.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6040740,
+     "Name": "Fussy Cat Mince & Morsels Mixed Collection Wet Cat Food",
+     "Brand": "Fussy Cat",
+     "PackageSize": "80g x 24 pack",
+     "UrlFriendlyName": "fussy-cat-mince-morsels-mixed-collection-wet-cat-food",
+     "Barcode": "9319185008949",
+     "Price": 17.5,
+     "WasPrice": 17.5,
+     "CupString": "$0.91 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6040740.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 53224,
+     "Name": "Whiskas Adult 1+ Years Wet Cat Food with Beef Mince Can",
+     "Brand": "Whiskas",
+     "PackageSize": "400g",
+     "UrlFriendlyName": "whiskas-adult-1-years-wet-cat-food-with-beef-mince-can",
+     "Barcode": "9310022360800",
+     "Price": 2.65,
+     "WasPrice": 2.65,
+     "CupString": "$0.66 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/053224.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 268308,
+     "Name": "Fancy Feast Adult Classic Savory Salmon Feast Patè Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-adult-classic-savory-salmon-feast-pat-wet-cat-food",
+     "Barcode": "8850011076028",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/268308.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 78599,
+     "Name": "Whiskas Adult 1+ Years Wet Cat Food with Chicken Mince Can",
+     "Brand": "Whiskas",
+     "PackageSize": "400g",
+     "UrlFriendlyName": "whiskas-adult-1-years-wet-cat-food-with-chicken-mince-can",
+     "Barcode": "9310022389702",
+     "Price": 2.65,
+     "WasPrice": 2.65,
+     "CupString": "$0.66 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/078599.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 268524,
+     "Name": "Fancy Feast Chicken Feast Classic Pate Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-chicken-feast-classic-pate-wet-cat-food",
+     "Barcode": "8850124097750",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/268524.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 349690,
+     "Name": "Dine Adult Wet Cat Food Saucy Morsels with Tuna & Cheese",
+     "Brand": "Dine",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "dine-adult-wet-cat-food-saucy-morsels-with-tuna-cheese",
+     "Barcode": "9334214018331",
+     "Price": 1.6,
+     "WasPrice": 1.6,
+     "CupString": "$1.88 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/349690.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 382716,
+     "Name": "Fancy Feast Adult Delights Chicken & Cheddar Cheese Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-adult-delights-chicken-cheddar-cheese-wet-cat-food",
+     "Barcode": "50000579310",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/382716.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 142151,
+     "Name": "Fussy Cat Grain Free Adult Wet Cat Food Pate & Pieces",
+     "Brand": "Fussy Cat",
+     "PackageSize": "80g x 12 pack",
+     "UrlFriendlyName": "fussy-cat-grain-free-adult-wet-cat-food-pate-pieces",
+     "Barcode": "9319185003906",
+     "Price": 13.5,
+     "WasPrice": 13.5,
+     "CupString": "$1.41 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/142151.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6066348,
+     "Name": "RAWR Chilled Kangaroo Cat Food Pouches",
+     "Brand": "RAWR",
+     "PackageSize": "60g x 7 pack",
+     "UrlFriendlyName": "rawr-chilled-kangaroo-cat-food-pouches",
+     "Barcode": "9309003156075",
+     "Price": 15,
+     "WasPrice": 15,
+     "CupString": "$3.57 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6066348.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 924580,
+     "Name": "Fussy Cat Fishy Slices & Jelly Wet Cat Food",
+     "Brand": "Fussy Cat",
+     "PackageSize": "80g x 12 pack",
+     "UrlFriendlyName": "fussy-cat-fishy-slices-jelly-wet-cat-food",
+     "Barcode": "9319185007829",
+     "Price": 13.5,
+     "WasPrice": 13.5,
+     "CupString": "$1.41 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/924580.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 387162,
+     "Name": "Fussy Cat Adult Grainfree Mince & Jelly Pouches Cat Wet Food",
+     "Brand": "Fussy Cat",
+     "PackageSize": "80g x 12 pack",
+     "UrlFriendlyName": "fussy-cat-adult-grainfree-mince-jelly-pouches-cat-wet-food",
+     "Barcode": "9319185005238",
+     "Price": 13.5,
+     "WasPrice": 13.5,
+     "CupString": "$1.41 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/387162.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 179506,
+     "Name": "Fancy Feast Adult Classic Chicken Feast Gravy Grilled Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-adult-classic-chicken-feast-gravy-grilled-wet-cat-food",
+     "Barcode": "8850011076080",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/179506.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 481086,
+     "Name": "Smitten Kitten Wet Cat Food Chicken Mince",
+     "Brand": "Smitten",
+     "PackageSize": "400g",
+     "UrlFriendlyName": "smitten-kitten-wet-cat-food-chicken-mince",
+     "Barcode": "9300633553715",
+     "Price": 1.4,
+     "WasPrice": 1.4,
+     "CupString": "$0.35 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/481086.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 963191,
+     "Name": "Dine Adult Wet Cat Food Slices with Succulent Chicken Trays",
+     "Brand": "Dine",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "dine-adult-wet-cat-food-slices-with-succulent-chicken-trays",
+     "Barcode": "9334214035055",
+     "Price": 1.6,
+     "WasPrice": 1.6,
+     "CupString": "$1.88 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/963191.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 87271,
+     "Name": "Fancy Feast Ocean whitefish & Tuna Adult Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-ocean-whitefish-tuna-adult-wet-cat-food",
+     "Barcode": "8850011075984",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/087271.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6031463,
+     "Name": "Smitten Wet Cat Food Casserole Chicken In Gravy",
+     "Brand": "Smitten",
+     "PackageSize": "400g",
+     "UrlFriendlyName": "smitten-wet-cat-food-casserole-chicken-in-gravy",
+     "Barcode": "9339687428298",
+     "Price": 1.4,
+     "WasPrice": 1.4,
+     "CupString": "$0.35 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6031463.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 38833,
+     "Name": "Whiskas 1+ Years Wet Cat Food Ocean Fish Loaf",
+     "Brand": "Whiskas",
+     "PackageSize": "400g",
+     "UrlFriendlyName": "whiskas-1-years-wet-cat-food-ocean-fish-loaf",
+     "Barcode": "9310022387005",
+     "Price": 2.65,
+     "WasPrice": 2.65,
+     "CupString": "$0.66 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/038833.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 382713,
+     "Name": "Fancy Feast Adult Delights Turkey & Cheddar Cheese Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-adult-delights-turkey-cheddar-cheese-wet-cat-food",
+     "Barcode": "50000579334",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/382713.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 481175,
+     "Name": "Smitten Wet Cat Food Tuna Mince",
+     "Brand": "Smitten",
+     "PackageSize": "400g",
+     "UrlFriendlyName": "smitten-wet-cat-food-tuna-mince",
+     "Barcode": "9300633553760",
+     "Price": 1.4,
+     "WasPrice": 1.4,
+     "CupString": "$0.35 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/481175.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 349120,
+     "Name": "Dine Adult Wet Cat Food Cuts In Gravy With Lamb Tray",
+     "Brand": "Dine",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "dine-adult-wet-cat-food-cuts-in-gravy-with-lamb-tray",
+     "Barcode": "9334214018232",
+     "Price": 1.6,
+     "WasPrice": 1.6,
+     "CupString": "$1.88 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/349120.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 239623,
+     "Name": "Pretty Wild Shredded Chicken & Tuna Wet Cat Food",
+     "Brand": "Pretty Wild",
+     "PackageSize": "80g",
+     "UrlFriendlyName": "pretty-wild-shredded-chicken-tuna-wet-cat-food",
+     "Barcode": "9353767306214",
+     "Price": 2,
+     "WasPrice": 2,
+     "CupString": "$2.50 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/239623.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 349123,
+     "Name": "Dine Adult Wet Cat Food Saucy Morsels with Salmon Tray",
+     "Brand": "Dine",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "dine-adult-wet-cat-food-saucy-morsels-with-salmon-tray",
+     "Barcode": "9334214018256",
+     "Price": 1.6,
+     "WasPrice": 1.6,
+     "CupString": "$1.88 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/349123.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 239296,
+     "Name": "Pretty Wild Chicken Salmon Shredded Wet Cat Food",
+     "Brand": "Pretty Wild",
+     "PackageSize": "80g",
+     "UrlFriendlyName": "pretty-wild-chicken-salmon-shredded-wet-cat-food",
+     "Barcode": "9353767306221",
+     "Price": 2,
+     "WasPrice": 2,
+     "CupString": "$2.50 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/239296.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 179502,
+     "Name": "Fancy Feast Adult Classic Tuna Feast In Gravy Grilled Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-adult-classic-tuna-feast-in-gravy-grilled-wet-cat-food",
+     "Barcode": "8850127006827",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/179502.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6038667,
+     "Name": "Dine Fillets Wet Cat Food Tuna & Prawn",
+     "Brand": "Dine",
+     "PackageSize": "60g",
+     "UrlFriendlyName": "dine-fillets-wet-cat-food-tuna-prawn",
+     "Barcode": "9334214064475",
+     "Price": 2.3,
+     "WasPrice": 2.3,
+     "CupString": "$3.83 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6038667.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6038608,
+     "Name": "Dine Fillets Wet Cat Food Tuna & Chicken",
+     "Brand": "Dine",
+     "PackageSize": "60g",
+     "UrlFriendlyName": "dine-fillets-wet-cat-food-tuna-chicken",
+     "Barcode": "9334214064482",
+     "Price": 2.3,
+     "WasPrice": 2.3,
+     "CupString": "$3.83 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6038608.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 268269,
+     "Name": "Fancy Feast Adult Classic Salmon Feast Gravy Grilled Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-adult-classic-salmon-feast-gravy-grilled-wet-cat-food",
+     "Barcode": "8850127006469",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/268269.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 327259,
+     "Name": "Fancy Feast Classic Ocean Whitefish Tuna Gravy Grilled Wet Cat Food",
+     "Brand": "Fancy Feast",
+     "PackageSize": "85g",
+     "UrlFriendlyName": "fancy-feast-classic-ocean-whitefish-tuna-gravy-grilled-wet-cat-food",
+     "Barcode": "8850011076103",
+     "Price": 0.95,
+     "WasPrice": 1.6,
+     "CupString": "$1.12 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/327259.jpg",
+     "HeaderTag": {
+      "Content": "Save $0.65"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 238689,
+     "Name": "Pretty Wild Simply Shredded Chicken Mackerel Wet Cat Food",
+     "Brand": "Pretty Wild",
+     "PackageSize": "80g",
+     "UrlFriendlyName": "pretty-wild-simply-shredded-chicken-mackerel-wet-cat-food",
+     "Barcode": "9353767306504",
+     "Price": 2,
+     "WasPrice": 2,
+     "CupString": "$2.50 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/238689.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  }
+ ],
+ "SearchResultsCount": 704
+}

@@ -1,0 +1,19 @@
+body { width: auto; max-width: 560px; margin: 0 auto; padding: 0 16px 24px; }
+header { padding: 20px 0 8px; }
+h1 { font-size: 18px; }
+h2 { font-size: 15px; margin: 0 0 6px; }
+main { padding: 0; }
+.card p.muted { margin: 0 0 12px; }
+.field { display: grid; gap: 4px; margin: 10px 0; font-size: 13px; }
+.field input { width: 100%; font: inherit; padding: 6px 8px; border: 1px solid var(--line); border-radius: 6px; background: var(--card); color: var(--fg); }
+.row.check { display: flex; align-items: center; gap: 6px; font-weight: 600; margin: 6px 0 4px; }
+.actions { display: flex; gap: 8px; margin-top: 14px; }
+.actions button { font-size: 13px; padding: 5px 14px; }
+.msg { margin: 10px 0 0; font-size: 13px; white-space: pre-line; }
+.msg.err { color: var(--warn); }
+.msg.ok { color: var(--accent); }
+.card + .card { margin-top: 12px; }
+.filebtn { display: inline-flex; align-items: center; cursor: pointer; font-size: 13px; padding: 5px 14px; border: 1px solid var(--line); border-radius: 6px; background: var(--chip); }
+.filebtn input { position: absolute; width: 1px; height: 1px; opacity: 0; }
+.filebtn:focus-within { outline: 2px solid var(--accent); outline-offset: 1px; }
+code { font-size: 12px; background: var(--chip); padding: 0 4px; border-radius: 4px; }

@@ -1,0 +1,25 @@
+{
+ "Product": {
+  "Stockcode": 793315,
+  "Name": "Coca-Cola Classic Soft Drink Cans",
+  "Brand": "Coca-Cola",
+  "PackageSize": "375mL x 10 pack",
+  "UrlFriendlyName": "coca-cola-classic-soft-drink-cans",
+  "Barcode": "9300675014779",
+  "Price": 23,
+  "WasPrice": 23,
+  "CupString": "$6.13 / 1L",
+  "IsAvailable": true,
+  "IsHalfPrice": false,
+  "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/793315.jpg",
+  "HeaderTag": null,
+  "CentreTag": {
+   "TagContent": "<a title=\"2 for $30.00\" href=\"/Shop/OfferGroup/25314726\"><span>2 for $30.00 - $4.00/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+   "MultibuyData": {
+    "Quantity": 2,
+    "Price": 30,
+    "CupTag": "$4.00/1L"
+   }
+  }
+ }
+}

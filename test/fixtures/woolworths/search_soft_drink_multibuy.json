@@ -1,0 +1,1109 @@
+{
+ "Products": [
+  {
+   "Products": [
+    {
+     "Stockcode": 793315,
+     "Name": "Coca-Cola Classic Soft Drink Cans",
+     "Brand": "Coca-Cola",
+     "PackageSize": "375mL x 10 pack",
+     "UrlFriendlyName": "coca-cola-classic-soft-drink-cans",
+     "Barcode": "9300675014779",
+     "Price": 23,
+     "WasPrice": 23,
+     "CupString": "$6.13 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/793315.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $30.00\" href=\"/Shop/OfferGroup/25314726\"><span>2 for $30.00 - $4.00/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 30,
+       "CupTag": "$4.00/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 669379,
+     "Name": "Coca-Cola Zero Sugar Soft Drink Cans",
+     "Brand": "Coca-Cola",
+     "PackageSize": "375mL x 10 pack",
+     "UrlFriendlyName": "coca-cola-zero-sugar-soft-drink-cans",
+     "Barcode": "9300675079686",
+     "Price": 23,
+     "WasPrice": 23,
+     "CupString": "$6.13 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/669379.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $30.00\" href=\"/Shop/OfferGroup/25314726\"><span>2 for $30.00 - $4.00/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 30,
+       "CupTag": "$4.00/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 42605,
+     "Name": "Coca-Cola Classic Soft Drink Cans",
+     "Brand": "Coca-Cola",
+     "PackageSize": "375mL x 24 pack",
+     "UrlFriendlyName": "coca-cola-classic-soft-drink-cans",
+     "Barcode": "9300675000628",
+     "Price": 27,
+     "WasPrice": 45,
+     "CupString": "$3.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/042605.jpg",
+     "HeaderTag": {
+      "Content": "Save $18.00"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 669683,
+     "Name": "Coca-Cola Zero Sugar Soft Drink Cans",
+     "Brand": "Coca-Cola",
+     "PackageSize": "375mL x 24 pack",
+     "UrlFriendlyName": "coca-cola-zero-sugar-soft-drink-cans",
+     "Barcode": "9300675079709",
+     "Price": 27,
+     "WasPrice": 45,
+     "CupString": "$3.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/669683.jpg",
+     "HeaderTag": {
+      "Content": "Save $18.00"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 140090,
+     "Name": "Kirks Pasito Soft Drink Bottle",
+     "Brand": "Kirks",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "kirks-pasito-soft-drink-bottle",
+     "Barcode": "9300624402138",
+     "Price": 1.8,
+     "WasPrice": 1.8,
+     "CupString": "$1.44 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/140090.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $3 - 19/05/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 333339,
+     "Name": "Woolworths Lemonade Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-lemonade-bottle",
+     "Barcode": "9339687219223",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/333339.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 374622,
+     "Name": "Woolworths Raspberry Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-raspberry-bottle",
+     "Barcode": "9300633219000",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/374622.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 140092,
+     "Name": "Kirks Creaming Soda Soft Drink Bottle",
+     "Brand": "Kirks",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "kirks-creaming-soda-soft-drink-bottle",
+     "Barcode": "9300624008279",
+     "Price": 1.8,
+     "WasPrice": 1.8,
+     "CupString": "$1.44 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/140092.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $3 - 19/05/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 32731,
+     "Name": "Coca-Cola Classic  Soft Drink Bottle",
+     "Brand": "Coca-Cola",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "coca-cola-classic-soft-drink-bottle",
+     "Barcode": "9300675001113",
+     "Price": 4.5,
+     "WasPrice": 4.5,
+     "CupString": "$3.60 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/032731.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $4.50\" href=\"/Shop/OfferGroup/25176642\"><span>2 for $4.50 - $1.80/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 4.5,
+       "CupTag": "$1.80/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 623034,
+     "Name": "Coca-Cola Zero Sugar Soft Drink Bottle",
+     "Brand": "Coca-Cola",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "coca-cola-zero-sugar-soft-drink-bottle",
+     "Barcode": "9300675079488",
+     "Price": 4.5,
+     "WasPrice": 4.5,
+     "CupString": "$3.60 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/623034.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $4.50\" href=\"/Shop/OfferGroup/25176642\"><span>2 for $4.50 - $1.80/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 4.5,
+       "CupTag": "$1.80/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 886819,
+     "Name": "Bundaberg Sparkling Passionfruit Drink",
+     "Brand": "Bundaberg",
+     "PackageSize": "375mL x 4 pack",
+     "UrlFriendlyName": "bundaberg-sparkling-passionfruit-drink",
+     "Barcode": "9311493002558",
+     "Price": 7.95,
+     "WasPrice": 7.95,
+     "CupString": "$5.30 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/886819.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 203552,
+     "Name": "Bundaberg Ginger Beer",
+     "Brand": "Bundaberg",
+     "PackageSize": "375mL x 10 pack",
+     "UrlFriendlyName": "bundaberg-ginger-beer",
+     "Barcode": "79373000108",
+     "Price": 13.95,
+     "WasPrice": 17.95,
+     "CupString": "$3.72 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/203552.jpg",
+     "HeaderTag": {
+      "Content": "Save $4.00"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 652009,
+     "Name": "Bundaberg Tropical Mango Sparkling Drink",
+     "Brand": "Bundaberg",
+     "PackageSize": "375mL x 4 pack",
+     "UrlFriendlyName": "bundaberg-tropical-mango-sparkling-drink",
+     "Barcode": "9311493003111",
+     "Price": 7.95,
+     "WasPrice": 7.95,
+     "CupString": "$5.30 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/652009.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 886806,
+     "Name": "Bundaberg Burgundee Creaming Soda",
+     "Brand": "Bundaberg",
+     "PackageSize": "375mL x 4 pack",
+     "UrlFriendlyName": "bundaberg-burgundee-creaming-soda",
+     "Barcode": "9311493002497",
+     "Price": 7.95,
+     "WasPrice": 7.95,
+     "CupString": "$5.30 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/886806.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 32673,
+     "Name": "Solo Original Lemon Soft Drink Bottle",
+     "Brand": "Solo",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "solo-original-lemon-soft-drink-bottle",
+     "Barcode": "9315596002491",
+     "Price": 2.4,
+     "WasPrice": 4,
+     "CupString": "$1.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/032673.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.60"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 570637,
+     "Name": "Woolworths Passionfruit Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-passionfruit-bottle",
+     "Barcode": "9339687219285",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/570637.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 756026,
+     "Name": "Woolworths Pineapple Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-pineapple-bottle",
+     "Barcode": "9300633417611",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/756026.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 178822,
+     "Name": "Kirks Sugar Free Pasito Soft Drink Bottle",
+     "Brand": "Kirks",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "kirks-sugar-free-pasito-soft-drink-bottle",
+     "Barcode": "9300624034681",
+     "Price": 1.8,
+     "WasPrice": 1.8,
+     "CupString": "$1.44 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/178822.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $3 - 19/05/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 7985,
+     "Name": "Pepsi Max Cola No Sugar Soft Drink Bottle",
+     "Brand": "Pepsi",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "pepsi-max-cola-no-sugar-soft-drink-bottle",
+     "Barcode": "9313820016504",
+     "Price": 2.4,
+     "WasPrice": 4,
+     "CupString": "$1.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/007985.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.60"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 756022,
+     "Name": "Woolworths Cola Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-cola-bottle",
+     "Barcode": "9300633417574",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/756022.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 260366,
+     "Name": "Kirks Sugar Free Creaming Soda Soft Drink Bottle",
+     "Brand": "Kirks",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "kirks-sugar-free-creaming-soda-soft-drink-bottle",
+     "Barcode": "9300624015741",
+     "Price": 1.8,
+     "WasPrice": 1.8,
+     "CupString": "$1.44 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/260366.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $3 - 19/05/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 52558,
+     "Name": "Kirks Lemonade Soft Drink Bottle",
+     "Brand": "Kirks",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "kirks-lemonade-soft-drink-bottle",
+     "Barcode": "9300624400042",
+     "Price": 1.8,
+     "WasPrice": 1.8,
+     "CupString": "$1.44 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/052558.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $3 - 19/05/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 333337,
+     "Name": "Woolworths Orange Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-orange-bottle",
+     "Barcode": "9300633999278",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/333337.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 707972,
+     "Name": "Schweppes Traditional Brown Creaming Soda Soft Drink Bottle",
+     "Brand": "Schweppes",
+     "PackageSize": "1.1L",
+     "UrlFriendlyName": "schweppes-traditional-brown-creaming-soda-soft-drink-bottle",
+     "Barcode": "9315596006864",
+     "Price": 3.3,
+     "WasPrice": 3.3,
+     "CupString": "$3.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/707972.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 703402,
+     "Name": "Schweppes Traditional Raspberry Soft Drink Bottle",
+     "Brand": "Schweppes",
+     "PackageSize": "1.1L",
+     "UrlFriendlyName": "schweppes-traditional-raspberry-soft-drink-bottle",
+     "Barcode": "9315596006888",
+     "Price": 3.3,
+     "WasPrice": 3.3,
+     "CupString": "$3.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/703402.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 333342,
+     "Name": "Woolworths Lemon Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-lemon-bottle",
+     "Barcode": "9339687219254",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/333342.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 703393,
+     "Name": "Schweppes Lemonade Soft Drink Bottle",
+     "Brand": "Schweppes",
+     "PackageSize": "1.1L",
+     "UrlFriendlyName": "schweppes-lemonade-soft-drink-bottle",
+     "Barcode": "9315596006840",
+     "Price": 3.3,
+     "WasPrice": 3.3,
+     "CupString": "$3.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/703393.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 756025,
+     "Name": "Woolworths Lemonade Zero Sugar Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-lemonade-zero-sugar-bottle",
+     "Barcode": "9300633417604",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/756025.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 676312,
+     "Name": "Sunkist Zero Sugar Orange Soft Drink Bottle",
+     "Brand": "Sunkist",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "sunkist-zero-sugar-orange-soft-drink-bottle",
+     "Barcode": "9315596006956",
+     "Price": 2.4,
+     "WasPrice": 4,
+     "CupString": "$1.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/676312.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.60"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 180941,
+     "Name": "Coca-Cola Vanilla  Soft Drink Bottle Bottle",
+     "Brand": "Coca-Cola",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "coca-cola-vanilla-soft-drink-bottle-bottle",
+     "Barcode": "9300675020961",
+     "Price": 4.5,
+     "WasPrice": 4.5,
+     "CupString": "$3.60 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/180941.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $4.50\" href=\"/Shop/OfferGroup/25176642\"><span>2 for $4.50 - $1.80/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 4.5,
+       "CupTag": "$1.80/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 62170,
+     "Name": "Sprite Zero Sugar Lemonade Soft Drink Bottle",
+     "Brand": "Sprite",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "sprite-zero-sugar-lemonade-soft-drink-bottle",
+     "Barcode": "9300675087063",
+     "Price": 4.5,
+     "WasPrice": 4.5,
+     "CupString": "$3.60 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/062170.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $4.50\" href=\"/Shop/OfferGroup/25176642\"><span>2 for $4.50 - $1.80/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 4.5,
+       "CupTag": "$1.80/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 756023,
+     "Name": "Woolworths Cola Sugar Zero Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-cola-sugar-zero-bottle",
+     "Barcode": "9300633417581",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/756023.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 260368,
+     "Name": "Kirks Sugar Free Lemonade Soft Drink  Bottle",
+     "Brand": "Kirks",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "kirks-sugar-free-lemonade-soft-drink-bottle",
+     "Barcode": "9300624015789",
+     "Price": 1.8,
+     "WasPrice": 1.8,
+     "CupString": "$1.44 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/260368.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $3 - 19/05/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 676277,
+     "Name": "Solo Zero Sugar Original Lemon Soft Drink Bottle",
+     "Brand": "Solo",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "solo-zero-sugar-original-lemon-soft-drink-bottle",
+     "Barcode": "9315596006949",
+     "Price": 2.4,
+     "WasPrice": 4,
+     "CupString": "$1.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/676277.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.60"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6084323,
+     "Name": "Solo Zero Sugar Lemon Raspberry Soft Drink Bottle",
+     "Brand": "Solo",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "solo-zero-sugar-lemon-raspberry-soft-drink-bottle",
+     "Barcode": "9315596010465",
+     "Price": 2.4,
+     "WasPrice": 4,
+     "CupString": "$1.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6084323.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.60"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 95325,
+     "Name": "Sprite Lemonade Soft Drink Bottle",
+     "Brand": "Sprite",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "sprite-lemonade-soft-drink-bottle",
+     "Barcode": "9300675008013",
+     "Price": 4.5,
+     "WasPrice": 4.5,
+     "CupString": "$3.60 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/095325.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $4.50\" href=\"/Shop/OfferGroup/25176642\"><span>2 for $4.50 - $1.80/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 4.5,
+       "CupTag": "$1.80/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 38121,
+     "Name": "Coca-Cola Classic  Soft Drink Bottle Bottle",
+     "Brand": "Coca-Cola",
+     "PackageSize": "2L",
+     "UrlFriendlyName": "coca-cola-classic-soft-drink-bottle-bottle",
+     "Barcode": "9300675001007",
+     "Price": 4,
+     "WasPrice": 4,
+     "CupString": "$2.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/038121.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 756029,
+     "Name": "Woolworths Lemon Zero Sugar Bottle",
+     "Brand": "Woolworths",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "woolworths-lemon-zero-sugar-bottle",
+     "Barcode": "9300633417642",
+     "Price": 1.15,
+     "WasPrice": 1.15,
+     "CupString": "$0.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/756029.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 803078,
+     "Name": "Coca-Cola Vanilla Zero Sugar Soft Drink Bottle",
+     "Brand": "Coca-Cola",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "coca-cola-vanilla-zero-sugar-soft-drink-bottle",
+     "Barcode": "9300675085519",
+     "Price": 4.5,
+     "WasPrice": 4.5,
+     "CupString": "$3.60 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/803078.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $4.50\" href=\"/Shop/OfferGroup/25176642\"><span>2 for $4.50 - $1.80/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 4.5,
+       "CupTag": "$1.80/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6033740,
+     "Name": "Mountain Dew Energised Soft Drink",
+     "Brand": "Mountain Dew",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "mountain-dew-energised-soft-drink",
+     "Barcode": "9313820004396",
+     "Price": 2.4,
+     "WasPrice": 4,
+     "CupString": "$1.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6033740.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.60"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 12011,
+     "Name": "Sunkist Orange Soft Drink Bottle",
+     "Brand": "Sunkist",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "sunkist-orange-soft-drink-bottle",
+     "Barcode": "9315596002620",
+     "Price": 2.4,
+     "WasPrice": 4,
+     "CupString": "$1.92 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/012011.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.60"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 32812,
+     "Name": "Fanta Orange Soft Drink Bottle",
+     "Brand": "Fanta",
+     "PackageSize": "1.25L",
+     "UrlFriendlyName": "fanta-orange-soft-drink-bottle",
+     "Barcode": "9300675003094",
+     "Price": 4.5,
+     "WasPrice": 4.5,
+     "CupString": "$3.60 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/032812.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": "<a title=\"2 for $4.50\" href=\"/Shop/OfferGroup/25176642\"><span>2 for $4.50 - $1.80/1L</span><i aria-hidden=\"true\" class=\"iconAct-Chevron_Right\"></i></a> ",
+      "MultibuyData": {
+       "Quantity": 2,
+       "Price": 4.5,
+       "CupTag": "$1.80/1L"
+      }
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 672966,
+     "Name": "Coca-Cola Zero Sugar Soft Drink Bottle",
+     "Brand": "Coca-Cola",
+     "PackageSize": "2L",
+     "UrlFriendlyName": "coca-cola-zero-sugar-soft-drink-bottle",
+     "Barcode": "9300675079501",
+     "Price": 4,
+     "WasPrice": 4,
+     "CupString": "$2.00 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/672966.jpg",
+     "HeaderTag": {
+      "Content": "EVERYDAY LOW PRICE"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6081408,
+     "Name": "Pepsi Max Soft Drink Bottle",
+     "Brand": "Pepsi",
+     "PackageSize": "2L",
+     "UrlFriendlyName": "pepsi-max-soft-drink-bottle",
+     "Barcode": "9313820004518",
+     "Price": 3.8,
+     "WasPrice": 3.8,
+     "CupString": "$1.90 / 1L",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6081408.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  }
+ ],
+ "SearchResultsCount": 1163
+}

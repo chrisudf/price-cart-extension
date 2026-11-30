@@ -1,0 +1,95 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>清单页预览</title>
+  <link rel="stylesheet" href="../app/popup/popup.css">
+  <!--
+    开发用：在普通浏览器里预览清单页。从仓库根目录起一个静态服务器（python -m http.server），
+    打开 /dev/popup-preview.html。chrome.runtime.sendMessage 换成内存版存储 + 真的 service，
+    数据用 test/fixtures 造（不联网）。?empty 看空清单。
+  -->
+  <script type="module">
+    import { createService } from "../app/lib/service.js";
+    import { createStore, memoryArea } from "../app/lib/store.js";
+    import { parseDetail, parseSearchJson } from "../app/lib/woolworths.js";
+
+    const get = (p) => fetch(`../test/fixtures/${p}`).then((r) => r.text());
+    const nextData = (html) => JSON.parse(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/.exec(html)[1]);
+    const [cocoHtml, dineHtml, halfHtml, wwDetail, wwSearch] = await Promise.all([
+      get("coles/pdp_regular_1251527.html"), get("coles/pdp_multibuy_2741452.html"),
+      get("coles/pdp_half_price_2739960.html"), get("woolworths/detail_regular_724514.json"),
+      get("woolworths/search_cocobella.json")]);
+
+    const DAY = 86400e3;
+    const clock = { t: Date.now() - 10 * DAY };
+    const ww = { search: async () => parseSearchJson(wwSearch), fetchProduct: async () => parseDetail(JSON.parse(wwDetail)) };
+    const store = createStore({ area: memoryArea(), now: () => clock.t });
+    const svc = createService({ store, ww, now: () => clock.t });
+
+    if (!location.search.includes("empty")) {
+      // 10 天前：Dine 猫粮（多件优惠，只有 Coles；之后没再看过 → 价格太旧）
+      ww.search = async () => [];
+      await svc.pageProduct({ store: "coles", raw: nextData(dineHtml).props.pageProps.product });
+      await svc.addItem({ store: "coles", product_id: "2741452", target_cents: 850 });
+      // 现在：Cocobella 两家（到价）、Woolworths 单家、Coles 半价猫粮（暂停）
+      clock.t = Date.now();
+      ww.search = async () => parseSearchJson(wwSearch);
+      await svc.pageProduct({ store: "coles", raw: nextData(cocoHtml).props.pageProps.product });
+      await svc.addItem({ store: "coles", product_id: "1251527", target_cents: 550 });
+      const half = await svc.pageProduct({ store: "coles", raw: nextData(halfHtml).props.pageProps.product });
+      await svc.addItem({ store: "coles", product_id: "2739960", target_cents: 1000 });
+      const paused = (await store.listItems())[0];
+      await svc.updateItem({ item_id: paused.id, patch: { paused: true } });
+      const { Product } = JSON.parse(wwDetail);
+      await svc.pageProduct({ store: "woolworths", raw: { Product: { ...Product, Stockcode: 111, Barcode: "9300000000017", Name: "Example Tea Bags", Brand: "Example", PackageSize: "100pk", UrlFriendlyName: "example-tea-bags", Price: 6, WasPrice: 6 } } });
+      await svc.addItem({ store: "woolworths", product_id: "111", target_cents: 500 });
+    }
+
+    // 每日检查：真 runCheck；通知只打到控制台，记在 window.__notifications
+    const { runCheck, nextDailyAt, RunInProgress } = await import("../app/lib/check.js");
+    window.__notifications = [];
+    const notify = async (n) => { window.__notifications.push(n); console.log("[通知]", n.title, "\n" + n.message); return true; };
+    const status = async () => {
+      const runs = (await store.kvGet("runs")) || [];
+      return { ok: true, last_run: runs.at(-1) || null, running: !!(await store.kvGet("run:lock")), next_at: nextDailyAt(Date.now()) };
+    };
+    const runNow = async () => {
+      try {
+        return { ok: true, run: await runCheck({ store, ww, notify, now: () => clock.t, reason: "manual" }) };
+      } catch (e) {
+        if (e instanceof RunInProgress) return { ok: false, error: e.message };
+        throw e;
+      }
+    };
+
+    window.chrome = {
+      runtime: {
+        lastError: undefined,
+        openOptionsPage() { console.log("[预览] 打开设置页"); },
+        sendMessage(msg, cb) {
+          const h = { listView: svc.listView, updateItem: svc.updateItem, removeItem: svc.removeItem, status, runCheck: runNow }[msg.type];
+          Promise.resolve(h ? h(msg) : { ok: false, error: `未知消息 ${msg.type}` }).then(cb);
+        },
+      },
+    };
+    await import("../app/popup/popup.js");
+  </script>
+</head>
+<body>
+  <header>
+    <h1>比价清单</h1>
+    <p id="summary" class="muted" aria-live="polite"></p>
+  </header>
+  <main id="list" aria-busy="true"></main>
+  <p id="flash" class="flash" role="status" hidden></p>
+  <footer>
+    <div class="checkbar">
+      <span id="checkline" class="muted" aria-live="polite"></span>
+      <button id="checknow" type="button">立即检查</button>
+    </div>
+    <p class="muted">Woolworths 每天 12:00 查一次（Chrome 要开着；关着的话下次打开补查）。Coles 的价格在你打开那件商品时更新。 <button id="settings" type="button" class="link">设置（邮件、导入导出）</button></p>
+  </footer>
+</body>
+</html>

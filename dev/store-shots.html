@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>Price Cart – store screenshots</title>
+<!--
+  商店截图（1280×800）。从仓库根目录起静态服务器，打开 /dev/store-shots.html?shot=1|2|3，
+  或用 scripts/shots.ps1 让无头 Chrome 直接截成 PNG。
+  画面里用的是插件真实的浮层（content/overlay.js）和清单页（popup-preview.html），数据来自 test/fixtures；
+  不放超市的 logo、商品图片或网页截图。
+-->
+<style>
+  * { box-sizing: border-box; }
+  html, body { margin: 0; width: 1280px; height: 800px; overflow: hidden; }
+  body { font: 16px/1.5 system-ui, -apple-system, "Segoe UI", sans-serif; color: #1d1d1f;
+    background: linear-gradient(135deg, #eaf6ef 0%, #f6f6f8 55%, #eef1f6 100%); }
+  .copy { position: absolute; left: 72px; top: 0; bottom: 0; width: 470px; display: flex; flex-direction: column; justify-content: center; }
+  .badge { display: inline-flex; align-items: center; gap: 10px; font-weight: 700; color: #0a7d3e; margin-bottom: 18px; }
+  .badge img { width: 40px; height: 40px; }
+  h1 { font-size: 42px; line-height: 1.15; margin: 0 0 18px; letter-spacing: -.01em; }
+  ul { margin: 0; padding: 0; list-style: none; }
+  li { margin: 10px 0; padding-left: 28px; position: relative; font-size: 18px; color: #3a3a3f; }
+  li::before { content: ""; position: absolute; left: 0; top: 9px; width: 12px; height: 12px; border-radius: 3px; background: #0a7d3e; }
+  .foot { margin-top: 26px; font-size: 13px; color: #6b6b70; }
+  .stage { position: absolute; right: 0; top: 0; bottom: 0; width: 700px; }
+  /* 示意的商品页（不是任何超市的页面） */
+  .mockpage { position: absolute; left: 40px; right: 40px; top: 70px; bottom: 70px; background: #fff; border-radius: 14px;
+    box-shadow: 0 10px 40px rgba(0,0,0,.12); padding: 36px; display: flex; gap: 32px; }
+  .mockimg { width: 220px; height: 260px; border-radius: 12px; background: repeating-linear-gradient(45deg, #f0f2f5 0 14px, #e8ebef 14px 28px);
+    display: grid; place-items: center; color: #9a9aa0; font-size: 13px; }
+  .mockinfo .k { color: #6b6b70; font-size: 13px; }
+  .mockinfo .t { font-size: 24px; font-weight: 700; margin: 4px 0 12px; }
+  .mockinfo .p { font-size: 30px; font-weight: 800; }
+  .mockinfo .s { display: inline-block; margin-left: 8px; font-size: 13px; background: #ffe066; padding: 2px 6px; border-radius: 4px; vertical-align: middle; }
+  .bar { height: 12px; background: #f0f2f5; border-radius: 6px; margin: 14px 0; }
+  iframe.popup { position: absolute; left: 160px; top: 60px; width: 380px; height: 680px; border: 0; border-radius: 12px;
+    box-shadow: 0 16px 50px rgba(0,0,0,.22); background: #fff; }
+  .toast { position: absolute; right: 70px; width: 420px; background: #202024; color: #f2f2f5; border-radius: 10px; padding: 16px 18px;
+    box-shadow: 0 16px 50px rgba(0,0,0,.25); font-size: 14px; }
+  .toast .h { display: flex; align-items: center; gap: 10px; font-weight: 700; margin-bottom: 6px; }
+  .toast .h img { width: 22px; height: 22px; }
+  .toast .m { color: #c9c9ce; white-space: pre-line; }
+  .mail { position: absolute; right: 70px; width: 520px; background: #fff; border-radius: 12px; padding: 22px 24px; box-shadow: 0 16px 50px rgba(0,0,0,.14); }
+  .mail .from { font-size: 13px; color: #6b6b70; }
+  .mail .subj { font-size: 18px; font-weight: 700; margin: 4px 0 12px; }
+  .mail .row { padding: 8px 0; border-bottom: 1px solid #e3e3e8; display: flex; justify-content: space-between; gap: 12px; }
+  .mail a { color: #0a7d3e; }
+</style>
+</head>
+<body>
+<section class="copy" id="copy"></section>
+<section class="stage" id="stage"></section>
+<script type="module">
+  const shot = new URLSearchParams(location.search).get("shot") || "1";
+  const ICON = "../app/icons/icon128.png";
+  const COPY = {
+    "1": ["Compare Coles and Woolworths on the product page",
+      ["See the same product's price at the other store, matched by barcode", "Multi-buy deals compared per unit", "Every price shows when it was seen"]],
+    "2": ["Keep a price list with target prices",
+      ["Add items straight from the product page", "Edit targets, pause or remove items in one place", "Stale prices are flagged so you know what to re-check"]],
+    "3": ["Get told when the price drops",
+      ["Daily check at noon — or as soon as Chrome starts", "A system notification for everything that hit its target", "Optional email alerts through your own Resend account"]],
+  };
+  const [title, points] = COPY[shot];
+  document.getElementById("copy").innerHTML = `<div class="badge"><img src="${ICON}" alt="">Price Cart</div>
+    <h1>${title}</h1><ul>${points.map((p) => `<li>${p}</li>`).join("")}</ul>
+    <p class="foot">Not affiliated with Coles or Woolworths. Interface in Chinese.</p>`;
+  const stage = document.getElementById("stage");
+
+  if (shot === "1") {
+    stage.innerHTML = `<div class="mockpage"><div class="mockimg">product image</div><div class="mockinfo">
+      <div class="k">Example product page</div><div class="t">Coconut Water Straight Up 1L</div>
+      <div><span class="p">$3.30</span><span class="s">Save $2.20</span></div>
+      <div class="bar" style="width:240px"></div><div class="bar" style="width:200px"></div><div class="bar" style="width:260px"></div></div></div>`;
+    // 浮层：真的 overlay.js + 真的 service（内存存储），数据来自测试数据；当成在 Coles 商品页上
+    const { createService } = await import("../app/lib/service.js");
+    const { createStore, memoryArea } = await import("../app/lib/store.js");
+    const ww = await import("../app/lib/woolworths.js");
+    const fx = (p) => fetch(`../test/fixtures/${p}`).then((r) => r.text());
+    const html = await fx("coles/pdp_regular_1251527.html");
+    const raw = JSON.parse(/<script id="__NEXT_DATA__"[^>]*>([\s\S]*?)<\/script>/.exec(html)[1]).props.pageProps.product;
+    raw.pricing = { ...raw.pricing, now: 3.3, was: 5.5, comparable: "$3.30/ 1L" };
+    const wwRaw = JSON.parse(await fx("woolworths/detail_regular_724514.json"));
+    wwRaw.Product.CentreTag = { TagContent: "2 for $7.00", MultibuyData: { Quantity: 2, Price: 7 } };
+    const store = createStore({ area: memoryArea() });
+    const svc = createService({ store, now: Date.now, ww: { search: async () => [ww.parseDetail(wwRaw)], fetchProduct: async () => ww.parseDetail(wwRaw) } });
+    window.chrome = {
+      runtime: { sendMessage(msg, cb) { const h = { pageProduct: svc.pageProduct, addItem: svc.addItem }[msg.type]; Promise.resolve(h && h(msg)).then(cb); } },
+      storage: { local: { get: async () => ({}), set: async () => {} } },
+    };
+    history.replaceState(null, "", `/product/cocobella-coconut-water-straight-up-1l-1251527${location.search}`);
+    const src = (await fetch("../app/content/overlay.js").then((r) => r.text()))
+      .replace('location.hostname.endsWith("coles.com.au")', "true");
+    const s = document.createElement("script");
+    s.textContent = src;
+    document.body.append(s);
+    setTimeout(() => window.postMessage({ channel: "price-cart", store: "coles", path: location.pathname, kind: "product", raw }, location.origin), 300);
+  } else if (shot === "2") {
+    stage.innerHTML = `<iframe class="popup" src="popup-preview.html" title="Price list"></iframe>`;
+  } else {
+    stage.innerHTML = `<div class="toast" style="top:110px"><div class="h"><img src="${ICON}" alt="">price-cart：2 件到价</div>
+      <div class="m">Cocobella 椰子水 1L：Coles $3.30（目标 $3.50）
+      Häagen-Dazs 457mL：Woolworths 买满 2 件每件 $7.00（目标 $8.00）</div></div>
+      <div class="mail" style="top:300px"><div class="from">price-cart &lt;alerts@example.com&gt;</div>
+      <div class="subj">price-cart：2 件到价</div>
+      <div class="row"><span><b>Cocobella 椰子水 1L</b><br><a>Coles</a> $3.30</span><span style="color:#6b6b70">目标 $3.50</span></div>
+      <div class="row"><span><b>Häagen-Dazs 457mL</b><br><a>Woolworths</a> 买满 2 件每件 $7.00</span><span style="color:#6b6b70">目标 $8.00</span></div>
+      <p style="color:#6b6b70;font-size:12px;margin:12px 0 0">price-cart 浏览器插件发的。</p></div>`;
+  }
+</script>
+</body>
+</html>

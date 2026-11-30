@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>price-cart 设置</title>
+  <link rel="stylesheet" href="../popup/popup.css">
+  <link rel="stylesheet" href="options.css">
+</head>
+<body>
+  <header>
+    <h1>price-cart 设置</h1>
+  </header>
+  <main>
+    <section class="card" aria-labelledby="email-h">
+      <h2 id="email-h">邮件提醒</h2>
+      <p class="muted">到价时，除了系统通知，再往你的邮箱发一封（手机上也能收到）。用你自己的 <a href="https://resend.com" target="_blank" rel="noopener">Resend</a> 账号发信：key 只存在这台电脑的浏览器里，只发给 api.resend.com。</p>
+      <form id="form" novalidate>
+        <label class="row check"><input type="checkbox" id="enabled"> 打开邮件提醒</label>
+        <label class="field">Resend API key
+          <input type="password" id="api_key" autocomplete="off" spellcheck="false" placeholder="re_…">
+          <span id="key_hint" class="muted"></span>
+        </label>
+        <label class="field">收件邮箱（多个用逗号隔开）
+          <input type="text" id="to" autocomplete="off" spellcheck="false" placeholder="you@example.com">
+        </label>
+        <label class="field">发件地址
+          <input type="text" id="from" autocomplete="off" spellcheck="false" placeholder="onboarding@resend.dev">
+          <span class="muted">没验证自己的域名就用默认的 onboarding@resend.dev（只能发给注册 Resend 的那个邮箱）。</span>
+        </label>
+        <div class="actions">
+          <button type="submit" class="primary" id="save">保存</button>
+          <button type="button" id="test">发测试邮件</button>
+        </div>
+        <p id="msg" class="msg" role="status" aria-live="polite"></p>
+      </form>
+    </section>
+
+    <section class="card" aria-labelledby="data-h">
+      <h2 id="data-h">导出 / 导入清单</h2>
+      <p class="muted">导出成一个 JSON 文件：备份、换电脑，或者发给朋友。包括条目、目标价、价格历史，<b>不包括</b>邮件设置和 key。导入时，清单里已经有的商品会跳过。网页版的清单用 <code>python -m app.export</code> 导出后，也从这里导入。</p>
+      <div class="actions">
+        <button type="button" class="primary" id="export">导出清单</button>
+        <label class="filebtn"><input type="file" id="import" accept=".json,application/json"> 导入…</label>
+      </div>
+      <p id="dmsg" class="msg" role="status" aria-live="polite"></p>
+    </section>
+  </main>
+  <script type="module" src="options.js"></script>
+</body>
+</html>

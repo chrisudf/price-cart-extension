@@ -1,0 +1,15 @@
+{
+  "name": "price-cart-extension",
+  "private": true,
+  "type": "module",
+  "description": "Price Cart Chrome extension: compare Coles and Woolworths prices, track target prices. app/ is the extension (no build step).",
+  "scripts": {
+    "test": "vitest run",
+    "pack": "node scripts/pack.mjs",
+    "trim-fixtures": "node scripts/trim-fixtures.mjs"
+  },
+  "devDependencies": {
+    "vitest": "3.2.4"
+  },
+  "license": "MIT"
+}

@@ -1,0 +1,694 @@
+{
+ "Products": [
+  {
+   "Products": [
+    {
+     "Stockcode": 6062016,
+     "Name": "Pringles Hot & Spicy Potato Chips",
+     "Brand": "Pringles",
+     "PackageSize": "53g",
+     "UrlFriendlyName": "pringles-hot-spicy-potato-chips",
+     "Barcode": "8886467114618",
+     "Price": 1.35,
+     "WasPrice": 2.7,
+     "CupString": "$2.55 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": true,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6062016.jpg",
+     "HeaderTag": {
+      "Content": "Save $1.35"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6083465,
+     "Name": "Pringles Cheesy Garlic Potato Chips",
+     "Brand": "Pringles",
+     "PackageSize": "134g",
+     "UrlFriendlyName": "pringles-cheesy-garlic-potato-chips",
+     "Barcode": "8886467131554",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$4.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6083465.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6078275,
+     "Name": "Pringles Sizzling Meat Lovers Pizza Flavour Potato Chips",
+     "Brand": "Pringles",
+     "PackageSize": "134g",
+     "UrlFriendlyName": "pringles-sizzling-meat-lovers-pizza-flavour-potato-chips",
+     "Barcode": "8886467131509",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$4.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6078275.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6084159,
+     "Name": "Pringles Zesty Chilli & Lime Flavour Potato Chips",
+     "Brand": "Pringles",
+     "PackageSize": "134g",
+     "UrlFriendlyName": "pringles-zesty-chilli-lime-flavour-potato-chips",
+     "Barcode": "8886467131523",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$4.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6084159.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 781394,
+     "Name": "Red Rock Deli Potato Chips Honey Soy Chicken",
+     "Brand": "Red Rock Deli",
+     "PackageSize": "165g",
+     "UrlFriendlyName": "red-rock-deli-potato-chips-honey-soy-chicken",
+     "Barcode": "9310015240621",
+     "Price": 3.6,
+     "WasPrice": 6,
+     "CupString": "$2.18 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/781394.jpg",
+     "HeaderTag": {
+      "Content": "Save $2.40"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 781396,
+     "Name": "Red Rock Deli Potato Chips Sea Salt",
+     "Brand": "Red Rock Deli",
+     "PackageSize": "165g",
+     "UrlFriendlyName": "red-rock-deli-potato-chips-sea-salt",
+     "Barcode": "9310015240614",
+     "Price": 3.6,
+     "WasPrice": 6,
+     "CupString": "$2.18 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/781396.jpg",
+     "HeaderTag": {
+      "Content": "Save $2.40"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 781370,
+     "Name": "Red Rock Deli Potato Chips Sweet Chilli & Sour Cream",
+     "Brand": "Red Rock Deli",
+     "PackageSize": "165g",
+     "UrlFriendlyName": "red-rock-deli-potato-chips-sweet-chilli-sour-cream",
+     "Barcode": "9310015240645",
+     "Price": 3.6,
+     "WasPrice": 6,
+     "CupString": "$2.18 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/781370.jpg",
+     "HeaderTag": {
+      "Content": "Save $2.40"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 82361,
+     "Name": "Sunbites Grain Waves Wholegrain Chips Sour Cream & Chives",
+     "Brand": "Sunbites",
+     "PackageSize": "170g",
+     "UrlFriendlyName": "sunbites-grain-waves-wholegrain-chips-sour-cream-chives",
+     "Barcode": "9310015248849",
+     "Price": 2.5,
+     "WasPrice": 5,
+     "CupString": "$1.47 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": true,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/082361.jpg",
+     "HeaderTag": {
+      "Content": "Save $2.50"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 826731,
+     "Name": "Doritos Corn Chips Cheese Supreme Share Pack",
+     "Brand": "Doritos",
+     "PackageSize": "170g",
+     "UrlFriendlyName": "doritos-corn-chips-cheese-supreme-share-pack",
+     "Barcode": "9310015241925",
+     "Price": 3.5,
+     "WasPrice": 3.5,
+     "CupString": "$2.06 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/826731.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $5 - 04/08/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 236699,
+     "Name": "Kettle Original Sea Salt Potato Chips",
+     "Brand": "Kettle",
+     "PackageSize": "165g",
+     "UrlFriendlyName": "kettle-original-sea-salt-potato-chips",
+     "Barcode": "9310988019200",
+     "Price": 3.6,
+     "WasPrice": 3.6,
+     "CupString": "$2.18 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/236699.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $6 - 30/06/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6084474,
+     "Name": "Pringles Original Lightly Salted Potato Chips",
+     "Brand": "Pringles",
+     "PackageSize": "134g",
+     "UrlFriendlyName": "pringles-original-lightly-salted-potato-chips",
+     "Barcode": "8886467131561",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$4.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6084474.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 781402,
+     "Name": "Red Rock Deli Potato Chips Sea Salt & Balsamic Vinegar",
+     "Brand": "Red Rock Deli",
+     "PackageSize": "165g",
+     "UrlFriendlyName": "red-rock-deli-potato-chips-sea-salt-balsamic-vinegar",
+     "Barcode": "9310015240638",
+     "Price": 3.6,
+     "WasPrice": 6,
+     "CupString": "$2.18 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/781402.jpg",
+     "HeaderTag": {
+      "Content": "Save $2.40"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 274326,
+     "Name": "Thins Chips Light & Tangy",
+     "Brand": "Thins",
+     "PackageSize": "175g",
+     "UrlFriendlyName": "thins-chips-light-tangy",
+     "Barcode": "9310988009294",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.86 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/274326.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 826730,
+     "Name": "Smith's Crinkle Cut Potato Chips Original",
+     "Brand": "Smith's",
+     "PackageSize": "170g",
+     "UrlFriendlyName": "smith-s-crinkle-cut-potato-chips-original",
+     "Barcode": "9310015241888",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.94 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/826730.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 826738,
+     "Name": "Smith's Crinkle Cut Potato Chips Salt & Vinegar",
+     "Brand": "Smith's",
+     "PackageSize": "170g",
+     "UrlFriendlyName": "smith-s-crinkle-cut-potato-chips-salt-vinegar",
+     "Barcode": "9310015241895",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.94 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/826738.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 274324,
+     "Name": "Thins Chips Original",
+     "Brand": "Thins",
+     "PackageSize": "175g",
+     "UrlFriendlyName": "thins-chips-original",
+     "Barcode": "9310988009287",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.86 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/274324.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 725808,
+     "Name": "Woolworths Crinkle Cut Chips Original Crinkle Cut Original",
+     "Brand": "Woolworths",
+     "PackageSize": "175g",
+     "UrlFriendlyName": "woolworths-crinkle-cut-chips-original-crinkle-cut-original",
+     "Barcode": "9300633310066",
+     "Price": 2,
+     "WasPrice": 2,
+     "CupString": "$1.14 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/725808.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 319951,
+     "Name": "Thins Chips Salt & Vinegar",
+     "Brand": "Thins",
+     "PackageSize": "175g",
+     "UrlFriendlyName": "thins-chips-salt-vinegar",
+     "Barcode": "9310988009270",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.86 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/319951.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 479502,
+     "Name": "Pringles Sour Cream & Onion Potato Chips",
+     "Brand": "Pringles",
+     "PackageSize": "134g",
+     "UrlFriendlyName": "pringles-sour-cream-onion-potato-chips",
+     "Barcode": "8886467103421",
+     "Price": 5.5,
+     "WasPrice": 5.5,
+     "CupString": "$4.10 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/479502.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 660337,
+     "Name": "Cheezels Cheese Box",
+     "Brand": "Cheezels",
+     "PackageSize": "125g",
+     "UrlFriendlyName": "cheezels-cheese-box",
+     "Barcode": "9310988016346",
+     "Price": 3.5,
+     "WasPrice": 3.5,
+     "CupString": "$2.80 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/660337.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 826733,
+     "Name": "Smith's Crinkle Cut Potato Chips Barbecue",
+     "Brand": "Smith's",
+     "PackageSize": "170g",
+     "UrlFriendlyName": "smith-s-crinkle-cut-potato-chips-barbecue",
+     "Barcode": "9310015241857",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.94 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/826733.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 826729,
+     "Name": "Smith's Crinkle Cut Potato Chips Chicken",
+     "Brand": "Smith's",
+     "PackageSize": "170g",
+     "UrlFriendlyName": "smith-s-crinkle-cut-potato-chips-chicken",
+     "Barcode": "9310015241871",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.94 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/826729.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 340997,
+     "Name": "Woolworths Original Salted Corn Chips",
+     "Brand": "Woolworths",
+     "PackageSize": "175g",
+     "UrlFriendlyName": "woolworths-original-salted-corn-chips",
+     "Barcode": "9339687349333",
+     "Price": 2.2,
+     "WasPrice": 2.2,
+     "CupString": "$1.26 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/340997.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 826735,
+     "Name": "Smith's Crinkle Cut Potato Chips Cheese & Onion",
+     "Brand": "Smith's",
+     "PackageSize": "170g",
+     "UrlFriendlyName": "smith-s-crinkle-cut-potato-chips-cheese-onion",
+     "Barcode": "9310015241864",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.94 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/826735.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 339134,
+     "Name": "Smith's Thinly Cut Potato Chips Share Pack Original",
+     "Brand": "Smith's",
+     "PackageSize": "175g",
+     "UrlFriendlyName": "smith-s-thinly-cut-potato-chips-share-pack-original",
+     "Barcode": "9310015232343",
+     "Price": 2.5,
+     "WasPrice": 2.5,
+     "CupString": "$1.43 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/339134.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $3 - 14/07/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 6085075,
+     "Name": "Smith's Crinkle Cut Sour Cream & Onion Potato Chips",
+     "Brand": "Smith's",
+     "PackageSize": "170g",
+     "UrlFriendlyName": "smith-s-crinkle-cut-sour-cream-onion-potato-chips",
+     "Barcode": "9310015260728",
+     "Price": 5,
+     "WasPrice": 5,
+     "CupString": "$2.94 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/6085075.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 340561,
+     "Name": "Woolworths Supreme Cheese Corn Chips",
+     "Brand": "Woolworths",
+     "PackageSize": "175g",
+     "UrlFriendlyName": "woolworths-supreme-cheese-corn-chips",
+     "Barcode": "9339687349340",
+     "Price": 2.2,
+     "WasPrice": 2.2,
+     "CupString": "$1.26 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/340561.jpg",
+     "HeaderTag": null,
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 781393,
+     "Name": "Red Rock Deli Potato Chips Share Pack Lime & Pepper",
+     "Brand": "Red Rock Deli",
+     "PackageSize": "165g",
+     "UrlFriendlyName": "red-rock-deli-potato-chips-share-pack-lime-pepper",
+     "Barcode": "9310015240652",
+     "Price": 3.6,
+     "WasPrice": 6,
+     "CupString": "$2.18 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/781393.jpg",
+     "HeaderTag": {
+      "Content": "Save $2.40"
+     },
+     "CentreTag": {
+      "TagContent": null,
+      "MultibuyData": null
+     }
+    }
+   ]
+  },
+  {
+   "Products": [
+    {
+     "Stockcode": 236807,
+     "Name": "Kettle Sea Salt & Vinegar Potato Chips",
+     "Brand": "Kettle",
+     "PackageSize": "165g",
+     "UrlFriendlyName": "kettle-sea-salt-vinegar-potato-chips",
+     "Barcode": "9310988019217",
+     "Price": 3.6,
+     "WasPrice": 3.6,
+     "CupString": "$2.18 / 100G",
+     "IsAvailable": true,
+     "IsHalfPrice": false,
+     "MediumImageFile": "https://cdn0.woolworths.media/content/wowproductimages/medium/236807.jpg",
+     "HeaderTag": {
+      "Content": "<span class=\"u-semibold\">Lower shelf price</span>"
+     },
+     "CentreTag": {
+      "TagContent": "<span>Range was $6 - 30/06/2026</span>",
+      "MultibuyData": null
+     }
+    }
+   ]
+  }
+ ],
+ "SearchResultsCount": 1805
+}
