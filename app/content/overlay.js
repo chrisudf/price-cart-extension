@@ -107,7 +107,10 @@
     if (s.multibuy_qty) bits.push(`买满 ${s.multibuy_qty} 件时每件价 · 单买 ${fmt(s.price_cents)}`);
     else if (s.promo_text) bits.push(s.promo_text);
     if (s.was_cents) bits.push(`原价 ${fmt(s.was_cents)}`);
-    if (s.unit_price_text) bits.push(s.unit_price_text);
+    if (s.unit_price_text) {
+      // 店家写的单价明显不对时，显示插件按规格算的，并说明
+      bits.push(s.unit_price_corrected ? `${s.unit_price_text}（按规格折算；网站写的 ${s.unit_price_original} 有误）` : s.unit_price_text);
+    }
     const when = isHere ? "本页" : ago(s.seen_at);
     return el("div", { class: `row${win ? " win" : ""}` },
       el("div", {},

@@ -336,3 +336,19 @@ describe("GTIN-14 包装位变体（2026-11-29 修的 bug）", () => {
     expect(v.other).not.toBeNull();
   });
 });
+
+describe("单价核对（2026-11-30 Woolworths Swisse 60 片装写成 $1,975.00 / 100EA）", () => {
+  it("Coles 页上显示的 Woolworths 同款：改成按规格算的单价，并保留原文", async () => {
+    const { svc, ww } = setup();
+    const swisse = () => ({ Product: { ...wwRaw().Product, Stockcode: 6025930, Name: "Swisse Ultiboost Calcium + D3 + K2 Tablets",
+      Brand: "Swisse", PackageSize: "60 pack", Barcode: "9300000000017", Price: 19.75, WasPrice: 39.5, IsHalfPrice: true,
+      CupString: "$1,975.00 / 100EA" } });
+    ww.searchResult = () => [wwlib.parseDetail(swisse())];
+    const raw = { ...colesRaw(), id: 1085315, name: "Ultiboost Calcium + D3 + K2", brand: "Swisse", size: "60 Pack", gtin: "9300000000017",
+      pricing: { now: 19.75, was: 39.5, comparable: "$32.92/ 100ea", priceDescription: "1/2 Price" } };
+    const v = await svc.pageProduct({ store: "coles", raw });
+    expect(v.here).toMatchObject({ unit_price_text: "$32.92/ 100ea", unit_price_corrected: false });
+    expect(v.other).toMatchObject({ unit_price_text: "$32.92 / 100EA", unit_price_corrected: true, unit_price_original: "$1,975.00 / 100EA" });
+    expect(v.cheaper).toBe("same");
+  });
+});

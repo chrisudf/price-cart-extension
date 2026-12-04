@@ -8,6 +8,7 @@ import * as coles from "./coles.js";
 import { pickEffective } from "./alerts.js";
 import { StoreError } from "./errors.js";
 import { snapshotFromProduct } from "./models.js";
+import { checkUnitPrice } from "./unitprice.js";
 import { findWwMatch, gtinMatch, normalizeGtin } from "./pairing.js";
 import { StoreInputError } from "./store.js";
 import { ImportError, buildExport, validateImport } from "./transfer.js";
@@ -39,10 +40,13 @@ function side(store, info, snap, { countMultibuy = true, seenAt, source, now }) 
   if (!snap) return null;
   const price = snap.status === "ok" && snap.available ? snap.price_cents : null;
   const [effective, qty] = pickEffective(price, snap.multibuy_qty, snap.multibuy_unit_cents, { allowMultibuy: countMultibuy });
+  // 店家的单价文字偶尔算错（Woolworths 60 片装写成 $1,975.00 / 100EA）：能核对就核对
+  const unit = checkUnitPrice(snap.price_cents, snap.unit_price_text, info.size);
   return {
     store, store_name: STORE_NAMES[store], name: info.name, url: info.url, product_id: info.product_id,
     status: snap.status, available: snap.available, price_cents: snap.price_cents, was_cents: snap.was_cents,
-    promo_text: snap.promo_text, unit_price_text: snap.unit_price_text,
+    promo_text: snap.promo_text, unit_price_text: unit.text,
+    unit_price_corrected: unit.corrected, unit_price_original: unit.original,
     effective_cents: effective, multibuy_qty: qty,
     seen_at: seenAt, source, stale: seenAt ? now - Date.parse(seenAt) > STALE_MS : false,
   };
