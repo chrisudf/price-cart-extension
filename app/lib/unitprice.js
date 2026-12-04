@@ -31,6 +31,12 @@ export function parseSize(size) {
     const [dim, factor] = UNIT[m[3]];
     return { dim, base: Number(m[1]) * Number(m[2]) * factor };
   }
+  // Woolworths 的写法："60g x 7 pack"、"375mL x 10 pack"
+  m = /^(\d+(?:\.\d+)?)\s*(kg|g|ml|l)\s*x\s*(\d+)\s*(?:pack|pk)?$/.exec(s);
+  if (m) {
+    const [dim, factor] = UNIT[m[2]];
+    return { dim, base: Number(m[1]) * factor * Number(m[3]) };
+  }
   m = /^(\d+(?:\.\d+)?)\s*(kg|g|ml|l)$/.exec(s);
   if (m) {
     const [dim, factor] = UNIT[m[2]];

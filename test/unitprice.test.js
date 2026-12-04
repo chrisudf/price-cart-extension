@@ -31,6 +31,8 @@ describe("解析", () => {
     ["1L", { dim: "volume", base: 1000 }],
     ["350mL", { dim: "volume", base: 350 }],
     ["7x85g", { dim: "mass", base: 595 }],
+    ["60g x 7 pack", { dim: "mass", base: 420 }],
+    ["375mL x 10 pack", { dim: "volume", base: 3750 }],
   ])("规格 %s", (size, want) => {
     expect(parseSize(size)).toEqual(want);
   });
@@ -65,6 +67,10 @@ describe("核对", () => {
     expect(checkUnitPrice(1000, "$1.68/ 100g", null).corrected).toBe(false);
     expect(checkUnitPrice(null, "$1,975.00 / 100EA", "60 pack")).toMatchObject({ text: "$1,975.00 / 100EA", corrected: false });
     expect(checkUnitPrice(1975, null, "60 pack")).toEqual({ text: null, corrected: false, original: null });
+  });
+
+  it("Woolworths 的 60g x 7 pack 写法也能核对", () => {
+    expect(checkUnitPrice(700, "$11.67 / 100g", "60g x 7 pack")).toMatchObject({ text: "$1.67 / 100g", corrected: true });
   });
 
   it("单位是 1 个：$2.00 / 1EA", () => {
